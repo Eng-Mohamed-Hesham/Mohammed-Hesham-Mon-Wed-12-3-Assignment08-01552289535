@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.min.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="logo">🍽</div>
+        <div class="header-text">
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="left-panel">
+          <div class="meal-image">
+            <div class="rating-badge">
+              <span class="star">★</span>
+              <span>4.8</span>
+              <span style="color: #999">(358 reviews)</span>
+            </div>
+          </div>
+          <div class="meal-stats">
+            <div class="stat-item">
+              <div class="stat-icon">⏱</div>
+              <div class="stat-label">Prep Time</div>
+              <div class="stat-value">10 min</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">🍳</div>
+              <div class="stat-label">Cook Time</div>
+              <div class="stat-value">15 min</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">👥</div>
+              <div class="stat-label">Servings</div>
+              <div class="stat-value">2 people</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-panel">
+          <div class="tags">
+            <span class="tag tag-easy">Easy</span>
+            <span class="tag tag-seafood">Seafood</span>
+          </div>
+
+          <h2 class="meal-title">Shrimp Scampi</h2>
+          <p class="meal-description">
+            Garlicky shrimp in white wine butter sauce
+          </p>
+
+          <div class="tabs">
+            <div class="tab active" onclick="switchTab(event, 'ingredients')">
+              🛒 Ingredients
+            </div>
+            <div class="tab" onclick="switchTab(event, 'instructions')">
+              📖 Instructions
+            </div>
+            <div class="tab" onclick="switchTab(event, 'nutrition')">
+              📊 Nutrition
+            </div>
+            <div class="tab" onclick="switchTab(event, 'tips')">
+              💡 Chef's Tips
+            </div>
+          </div>
+
+          <div id="ingredients" class="tab-content active">
+            <ul class="ingredients-list">
+              <li>400g large shrimp, peeled</li>
+              <li>300g linguine pasta</li>
+              <li>6 cloves garlic, minced</li>
+              <li>1/2 cup white wine</li>
+              <li>4 tablespoons butter</li>
+              <li>2 tablespoons olive oil</li>
+              <li>Fresh parsley, chopped</li>
+              <li>Lemon juice and zest</li>
+              <li>Red pepper flakes</li>
+            </ul>
+          </div>
+
+          <div id="instructions" class="tab-content">
+            <ol class="instructions-list">
+              <li>
+                Cook linguine according to package directions. Reserve 1 cup
+                pasta water.
+              </li>
+              <li>
+                Heat olive oil and 2 tablespoons butter in a large pan. Add
+                garlic and red pepper flakes, cook for 1 minute.
+              </li>
+              <li>
+                Add shrimp, cook until pink on both sides, about 3-4 minutes.
+                Remove and set aside.
+              </li>
+              <li>
+                Add white wine to pan, simmer for 2 minutes. Add remaining
+                butter and lemon juice.
+              </li>
+              <li>
+                Return shrimp to pan, add cooked pasta and toss. Add pasta water
+                if needed.
+              </li>
+            </ol>
+          </div>
+
+          <div id="nutrition" class="tab-content">
+            <div class="nutrition-grid">
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">🔥</span>
+                  <span>Calories</span>
+                </div>
+                <div class="nutrition-value">520 kcal</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">💪</span>
+                  <span>Protein</span>
+                </div>
+                <div class="nutrition-value">36g</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">🌾</span>
+                  <span>Carbohydrates</span>
+                </div>
+                <div class="nutrition-value">54g</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">🥑</span>
+                  <span>Fat</span>
+                </div>
+                <div class="nutrition-value">18g</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">🥬</span>
+                  <span>Fiber</span>
+                </div>
+                <div class="nutrition-value">3g</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="nutrition-label">
+                  <span class="nutrition-icon">🧂</span>
+                  <span>Sodium</span>
+                </div>
+                <div class="nutrition-value">620mg</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tips" class="tab-content">
+            <ul class="tips-list">
+              <li>Don't overcook shrimp - they cook very quickly</li>
+              <li>Use good quality white wine for best flavor</li>
+              <li>Toss pasta in sauce for maximum flavor absorption</li>
+              <li>Add extra lemon for bright, fresh taste</li>
+            </ul>
+          </div>
+
+          <div class="button-container">
+            <button class="try-another-btn" onclick="getRandomMeal()">
+              <span>🔄</span>
+              <span>Try Another Recipe</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="JS/index.js"></script>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
+
+
